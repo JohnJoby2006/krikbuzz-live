@@ -1,0 +1,33 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node build-vercel.mjs",
+  "outputDirectory": "public",
+  "functions": {
+    "api/live.py": {
+      "maxDuration": 300
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/ws",
+      "destination": "/api/live"
+    },
+    {
+      "source": "/api/health",
+      "destination": "/api/gateway?route=health"
+    },
+    {
+      "source": "/api/auth/:action",
+      "destination": "/api/gateway?route=auth/:action"
+    },
+    {
+      "source": "/api/matches",
+      "destination": "/api/gateway?route=matches"
+    },
+    {
+      "source": "/api/matches/demo/:action",
+      "destination": "/api/gateway?route=matches/demo/:action"
+    }
+  ]
+}
