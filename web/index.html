@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1935">
+<title>Krikbuzz Live · India vs Australia</title>
+<link rel="icon" href="/icon.svg"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/stadium.webp" as="image"><link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="live" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M7.8 7.6a6 6 0 0 0 0 8.8m8.4-8.8a6 6 0 0 1 0 8.8M4.9 4.8a10 10 0 0 0 0 14.4M19.1 4.8a10 10 0 0 1 0 14.4"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><path d="M21.5 10a9.5 9.5 0 1 1-7.6-7.3M17 11a5.1 5.1 0 1 1-4.3-4M12 12l8-8M16 8V4l4-3v4h3l-3 3z"/></symbol>
+<symbol id="cup" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v5m-5 1h10"/></symbol>
+<symbol id="bubble" viewBox="0 0 24 24"><path d="M20.8 11.5a9 9 0 0 1-12 8.6L3 21.5l1.4-5a9 9 0 1 1 16.4-5Z"/><path d="M8.5 12h.1m3.4 0h.1m3.4 0h.1"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M5 10a7 7 0 0 1 14 0q0 4 2 6v1H3v-1q2-2 2-6ZM10 20a2.3 2.3 0 0 0 4 0M12 2v1"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14a9.5 9.5 0 1 1-11-11A8 8 0 0 0 21 14Z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.6 1.6m12.4 12.4 1.6 1.6m0-15.6-1.6 1.6M5.8 18.2l-1.6 1.6"/></symbol>
+<symbol id="bat" viewBox="0 0 24 24"><path d="M3 16 14 5l5 5L8 21a1 1 0 0 1-1.5 0L3 17.5a1 1 0 0 1 0-1.5ZM16.5 7.5 22 2"/><circle cx="18" cy="18" r="2.5"/></symbol>
+<symbol id="ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M6 5c5 1 12 8 13 13M4 7c5 1 12 8 13 13"/></symbol>
+<symbol id="feedIcon" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H9l-6 3V5a2 2 0 0 1 2-2Zm2 6h10M7 13h6"/></symbol>
+<symbol id="table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20V10m6 10V4m6 16v-7m5 7V7" stroke-width="2.6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3Z" fill="currentColor"/><path d="M19 2v6m-3-3h6"/></symbol>
+<symbol id="paper" viewBox="0 0 24 24"><path d="M21 3 3 10l8 3 3 8zM11 13 21 3"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M11 3 5 9H2v6h3l6 6ZM15 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="mute" viewBox="0 0 24 24"><path d="M11 3 5 9H2v6h3l6 6ZM16 9l6 6m0-6-6 6"/></symbol>
+</svg>
+<header>
+<div class="wrap head">
+<a class="brand" href="#top" aria-label="Krikbuzz home"><img src="/icon.svg" width="42" height="42" alt="">Krik<span>buzz</span></a>
+<nav aria-label="Match navigation">
+<button data-go="top" class="on"><i data-icon="live"></i>Live match</button>
+<button data-go="predict"><i data-icon="target"></i>Predictions</button>
+<button data-go="rank"><i data-icon="cup"></i>Leaderboard</button>
+<button data-go="fans"><i data-icon="bubble"></i>Fan chat</button>
+</nav>
+<div class="tools">
+<button id="theme" aria-label="Dark mode" title="Switch theme"><i data-icon="moon"></i></button>
+<button id="alerts" aria-label="Wicket alerts" title="Wicket alerts"><i data-icon="bell"></i></button>
+<button id="account" class="primary"><i data-icon="user"></i><span id="who">Sign in</span></button>
+</div>
+</div>
+</header>
+<main id="top" class="wrap">
+<section class="panel match" aria-label="Live scoreboard">
+<div class="hero">
+<div class="meta"><span id="status" role="status">Joining</span><span>T20</span><span>Demo match</span><span id="innings">India vs Australia</span></div>
+<h1 id="teams"><span class="flag india"></span>India <small>vs</small><span class="flag australia"></span>Australia</h1>
+<div class="scoreline"><div id="score" aria-live="polite" aria-atomic="true">–/–</div><span id="overs"></span></div>
+<div id="situation">Connecting to the match…</div>
+<div class="over"><span>This over</span><div id="recent"></div><strong id="overRuns"></strong></div>
+<button class="audio" id="audio" aria-pressed="false" title="Listen to commentary" aria-label="Listen to commentary" hidden><i data-icon="mute"></i></button>
+</div>
+<div id="strip"><span>Loading players…</span></div>
+</section>
+<div class="grid">
+<section class="panel stream">
+<div class="tabs" aria-label="Match views">
+<button data-tab="commentary" aria-pressed="true"><i data-icon="feedIcon"></i>Commentary</button>
+<button data-tab="scorecard" aria-pressed="false"><i data-icon="table"></i>Scorecard</button>
+<button data-tab="analytics" aria-pressed="false"><i data-icon="bars"></i>Analytics</button>
+</div>
+<div id="commentary">
+<div class="toolbar"><h2>Ball by ball</h2><div class="select"><select id="filter" aria-label="Filter deliveries"><option value="all">All deliveries</option><option value="wickets">Wickets</option><option value="boundaries">Boundaries</option><option value="dots">Dot balls</option></select><i data-icon="chevron"></i></div></div>
+<div id="feed"><p class="empty">Waiting for the first ball…</p></div>
+<button id="more" hidden>Show more deliveries</button>
+</div>
+<div id="scorecard" hidden></div>
+<div id="analytics" hidden></div>
+</section>
+<aside>
+<section class="panel predict" id="predict" tabindex="-1">
+<div class="heading"><i data-icon="target"></i><h2>Predict the over</h2><span id="badge">Next over</span></div>
+<p id="prompt">Waiting for the next over…</p>
+<div id="choices"><button data-bucket="0-5">0–5</button><button data-bucket="6-10">6–10</button><button data-bucket="11+">11+</button></div>
+<div id="pick" role="status"></div>
+<div class="points"><i data-icon="star"></i><span><b>10 pts</b> exact</span><span><b>3 pts</b> adjacent</span><button data-go="rank">Standings</button></div>
+</section>
+<section class="panel ask">
+<div class="heading"><i data-icon="spark"></i><h2>Ask the match</h2></div>
+<div id="answer" role="status" hidden></div>
+<div class="quickList"><button class="quick">Top scorer?</button><button class="quick">Run rate?</button><button class="quick">Target?</button></div>
+<form id="ask" class="compose"><input aria-label="Question" placeholder="Ask about this innings…" maxlength="300" required><button id="voice" type="button" aria-label="Voice question" hidden><i data-icon="mic"></i></button><button type="submit" aria-label="Ask"><i data-icon="paper"></i></button></form>
+</section>
+<section class="panel fans" id="fans" tabindex="-1">
+<div class="heading"><i data-icon="bubble"></i><h2>Fan chat</h2></div>
+<div id="messages" role="log"><p class="empty">No messages yet. Start the conversation.</p></div>
+<form id="chat" class="compose"><input aria-label="Fan message" maxlength="280" placeholder="Message the fans…" required><button type="submit" aria-label="Send"><i data-icon="paper"></i></button></form>
+<div id="error" role="alert"></div>
+</section>
+<section id="summary" class="panel" hidden></section>
+</aside>
+</div>
+<footer>Krikbuzz Live <span>Simulated T20 · India vs Australia</span></footer>
+</main>
+<dialog id="login" aria-labelledby="heading">
+<button class="close" aria-label="Close">×</button><h2 id="heading">Sign in</h2>
+<form id="auth">
+<label hidden id="nameLabel">Display name<input name="display" autocomplete="nickname" maxlength="32"></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Password<input name="password" type="password" autocomplete="current-password" placeholder="At least 8 characters" minlength="8" required></label>
+<button class="primary">Continue</button></form>
+<p id="issue" role="alert"></p><button id="switch">Create account</button>
+</dialog>
+<dialog id="standings" aria-label="Leaderboard"><button class="close" aria-label="Close">×</button><div class="heading"><i data-icon="cup"></i><h2>Leaderboard</h2></div><p>All demo matches · Prediction points</p><div id="rank"></div></dialog>
+<dialog id="profile" aria-label="My profile"><button class="close" aria-label="Close">×</button><h2 id="myName"></h2><p id="myPoints"></p><button class="primary" id="logout">Sign out</button></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
